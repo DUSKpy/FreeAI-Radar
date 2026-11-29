@@ -3910,7 +3910,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "$0)",
+              "value": "Agnes 2.5 Flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -3941,7 +3941,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "claude",
             "base_url": null,
-            "model_id": "$0)",
+            "model_id": "Agnes 2.5 Flash",
             "protocols": [],
             "api_key": null
           },
@@ -3994,7 +3994,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "$0)",
+              "value": "Agnes 2.5 Flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -4025,7 +4025,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "codex",
             "base_url": null,
-            "model_id": "$0)",
+            "model_id": "Agnes 2.5 Flash",
             "protocols": [],
             "api_key": null
           },
@@ -4078,7 +4078,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "$0)",
+              "value": "Agnes 2.5 Flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -4109,7 +4109,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "gemini",
             "base_url": null,
-            "model_id": "$0)",
+            "model_id": "Agnes 2.5 Flash",
             "protocols": [],
             "api_key": null
           },
@@ -4162,7 +4162,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "$0)",
+              "value": "Agnes 2.5 Flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -4193,7 +4193,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "opencode",
             "base_url": null,
-            "model_id": "$0)",
+            "model_id": "Agnes 2.5 Flash",
             "protocols": [],
             "api_key": null
           },
@@ -4246,7 +4246,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "$0)",
+              "value": "Agnes 2.5 Flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -4277,7 +4277,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "openclaw",
             "base_url": null,
-            "model_id": "$0)",
+            "model_id": "Agnes 2.5 Flash",
             "protocols": [],
             "api_key": null
           },
@@ -4766,7 +4766,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "meta-llama/llama-prompt-guard-2-22m",
+              "value": "openai/gpt-oss-120b",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -4797,7 +4797,7 @@
             "provider_name": "Groq",
             "target_app": "claude",
             "base_url": "https://api.groq.com/openai/v1",
-            "model_id": "meta-llama/llama-prompt-guard-2-22m",
+            "model_id": "openai/gpt-oss-120b",
             "protocols": [],
             "api_key": null
           },
@@ -4850,7 +4850,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "meta-llama/llama-prompt-guard-2-22m",
+              "value": "openai/gpt-oss-120b",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -4881,7 +4881,7 @@
             "provider_name": "Groq",
             "target_app": "codex",
             "base_url": "https://api.groq.com/openai/v1",
-            "model_id": "meta-llama/llama-prompt-guard-2-22m",
+            "model_id": "openai/gpt-oss-120b",
             "protocols": [],
             "api_key": null
           },
@@ -4934,7 +4934,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "meta-llama/llama-prompt-guard-2-22m",
+              "value": "openai/gpt-oss-120b",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -4965,7 +4965,7 @@
             "provider_name": "Groq",
             "target_app": "gemini",
             "base_url": "https://api.groq.com/openai/v1",
-            "model_id": "meta-llama/llama-prompt-guard-2-22m",
+            "model_id": "openai/gpt-oss-120b",
             "protocols": [],
             "api_key": null
           },
@@ -5018,7 +5018,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "meta-llama/llama-prompt-guard-2-22m",
+              "value": "openai/gpt-oss-120b",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -5049,7 +5049,7 @@
             "provider_name": "Groq",
             "target_app": "opencode",
             "base_url": "https://api.groq.com/openai/v1",
-            "model_id": "meta-llama/llama-prompt-guard-2-22m",
+            "model_id": "openai/gpt-oss-120b",
             "protocols": [],
             "api_key": null
           },
@@ -5102,7 +5102,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "meta-llama/llama-prompt-guard-2-22m",
+              "value": "openai/gpt-oss-120b",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -5133,7 +5133,7 @@
             "provider_name": "Groq",
             "target_app": "openclaw",
             "base_url": "https://api.groq.com/openai/v1",
-            "model_id": "meta-llama/llama-prompt-guard-2-22m",
+            "model_id": "openai/gpt-oss-120b",
             "protocols": [],
             "api_key": null
           },
