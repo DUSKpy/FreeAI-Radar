@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-02T21:42:54Z",
-  "dataset_version": "sha256:59d9757c26f5db3d8596b734bb031d4c66a45f350902492b1be92e69de294606",
-  "changes_version": "sha256:ac9f7d734c0478593403bca546c0d35472e67561e8797dc284109919e06b57c0",
+  "generated_at": "2026-12-04T01:13:19Z",
+  "dataset_version": "sha256:4106490ef30240dba97ed83bc3a74997ea902850c89fe03997df2b838dbc7d0c",
+  "changes_version": "sha256:a6f2fe4ca8650bf5ccddf6a96d866bfa65bdee824b010624f74d882abb654a15",
   "counts": {
     "providers": 24,
     "models": 210,
-    "offers": 270,
+    "offers": 269,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 0
+    "changes_today": 2
   },
   "sources": [
     {
@@ -18,8 +18,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:42:53Z",
-      "last_success_at": "2026-12-02T21:42:53Z",
+      "last_attempt_at": "2026-12-04T01:13:18Z",
+      "last_success_at": "2026-12-04T01:13:18Z",
       "record_count": 63,
       "error": null
     },
@@ -29,9 +29,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:42:53Z",
-      "last_success_at": "2026-12-02T21:42:53Z",
-      "record_count": 235,
+      "last_attempt_at": "2026-12-04T01:13:18Z",
+      "last_success_at": "2026-12-04T01:13:18Z",
+      "record_count": 234,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-02T21:42:53Z",
+      "last_attempt_at": "2026-12-04T01:13:18Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:42:53Z",
-      "last_success_at": "2026-12-02T21:42:53Z",
+      "last_attempt_at": "2026-12-04T01:13:18Z",
+      "last_success_at": "2026-12-04T01:13:18Z",
       "record_count": 0,
       "error": null
     },
@@ -62,13 +62,17 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-02T21:42:53Z",
-      "last_success_at": "2026-12-02T21:42:53Z",
+      "last_attempt_at": "2026-12-04T01:13:18Z",
+      "last_success_at": "2026-12-04T01:13:18Z",
       "record_count": 0,
       "error": null
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-04",
+      "url": "data/reports/2026-12-04.md"
+    },
     {
       "date": "2026-11-30",
       "url": "data/reports/2026-11-30.md"
@@ -92,10 +96,6 @@
     {
       "date": "2026-11-24",
       "url": "data/reports/2026-11-24.md"
-    },
-    {
-      "date": "2026-11-23",
-      "url": "data/reports/2026-11-23.md"
     }
   ],
   "recent_changes": [
