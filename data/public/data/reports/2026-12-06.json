@@ -1,0 +1,111 @@
+{
+  "date": "2026-12-06",
+  "generated_at": "2026-12-06T07:48:34Z",
+  "data_cutoff": "2026-12-06T07:48:33Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 4,
+    "success_rate_percent": 80.0
+  },
+  "counts": {
+    "new": 3,
+    "important": 0,
+    "pending": 3,
+    "total": 3
+  },
+  "new_entries": [
+    {
+      "id": "ch_b1800110d7fc3f2f",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_2ce28af5eaf1c274",
+      "subject_label": "EmbeddingGemma 2 270M",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "EmbeddingGemma 2 270M",
+      "detected_at": "2026-12-06T07:48:33Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_b258351273d83450",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_22389edaca5d1b60",
+      "subject_label": "Granite 3.3 2B",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Granite 3.3 2B",
+      "detected_at": "2026-12-06T07:48:33Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_dd0641e9a4f417b0",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_b17ab3a78cd5f5d7",
+      "subject_label": "Qwen3.5 2B",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Qwen3.5 2B",
+      "detected_at": "2026-12-06T07:48:33Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [],
+  "pending": [
+    {
+      "id": "ch_b1800110d7fc3f2f",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_2ce28af5eaf1c274",
+      "subject_label": "EmbeddingGemma 2 270M",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "EmbeddingGemma 2 270M",
+      "detected_at": "2026-12-06T07:48:33Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_b258351273d83450",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_22389edaca5d1b60",
+      "subject_label": "Granite 3.3 2B",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Granite 3.3 2B",
+      "detected_at": "2026-12-06T07:48:33Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_dd0641e9a4f417b0",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_b17ab3a78cd5f5d7",
+      "subject_label": "Qwen3.5 2B",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Qwen3.5 2B",
+      "detected_at": "2026-12-06T07:48:33Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ]
+}
