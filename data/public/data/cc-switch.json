@@ -864,7 +864,7 @@
     "p_chutes-ai": {
       "provider_slug": "chutes-ai",
       "provider_name": "Chutes.ai",
-      "base_url": "https://api.chutes.ai/v1",
+      "base_url": "https://llm.chutes.ai/v1",
       "protocols": [],
       "apps": {
         "claude": {
@@ -905,7 +905,7 @@
             {
               "key": "endpoint",
               "label": "Base URL",
-              "value": "https://api.chutes.ai/v1",
+              "value": "https://llm.chutes.ai/v1",
               "required": true,
               "hint": "API 端点地址；Radar 已检查 /v1 拼接规则，不会重复拼接",
               "secret": false,
@@ -944,7 +944,7 @@
             "notice": "这是 FreeAI Radar 的数据交换文件，不是 CC Switch 原生导入文件。CC Switch 原生的批量导入能力请使用 ccswitch:// 深度链接。",
             "provider_name": "Chutes.ai",
             "target_app": "claude",
-            "base_url": "https://api.chutes.ai/v1",
+            "base_url": "https://llm.chutes.ai/v1",
             "model_id": "deepseek-ai/DeepSeek-R1",
             "protocols": [],
             "api_key": null
@@ -989,7 +989,7 @@
             {
               "key": "endpoint",
               "label": "Base URL",
-              "value": "https://api.chutes.ai/v1",
+              "value": "https://llm.chutes.ai/v1",
               "required": true,
               "hint": "API 端点地址；Radar 已检查 /v1 拼接规则，不会重复拼接",
               "secret": false,
@@ -1028,7 +1028,7 @@
             "notice": "这是 FreeAI Radar 的数据交换文件，不是 CC Switch 原生导入文件。CC Switch 原生的批量导入能力请使用 ccswitch:// 深度链接。",
             "provider_name": "Chutes.ai",
             "target_app": "codex",
-            "base_url": "https://api.chutes.ai/v1",
+            "base_url": "https://llm.chutes.ai/v1",
             "model_id": "deepseek-ai/DeepSeek-R1",
             "protocols": [],
             "api_key": null
@@ -1073,7 +1073,7 @@
             {
               "key": "endpoint",
               "label": "Base URL",
-              "value": "https://api.chutes.ai/v1",
+              "value": "https://llm.chutes.ai/v1",
               "required": true,
               "hint": "API 端点地址；Radar 已检查 /v1 拼接规则，不会重复拼接",
               "secret": false,
@@ -1112,7 +1112,7 @@
             "notice": "这是 FreeAI Radar 的数据交换文件，不是 CC Switch 原生导入文件。CC Switch 原生的批量导入能力请使用 ccswitch:// 深度链接。",
             "provider_name": "Chutes.ai",
             "target_app": "gemini",
-            "base_url": "https://api.chutes.ai/v1",
+            "base_url": "https://llm.chutes.ai/v1",
             "model_id": "deepseek-ai/DeepSeek-R1",
             "protocols": [],
             "api_key": null
@@ -1157,7 +1157,7 @@
             {
               "key": "endpoint",
               "label": "Base URL",
-              "value": "https://api.chutes.ai/v1",
+              "value": "https://llm.chutes.ai/v1",
               "required": true,
               "hint": "API 端点地址；Radar 已检查 /v1 拼接规则，不会重复拼接",
               "secret": false,
@@ -1196,7 +1196,7 @@
             "notice": "这是 FreeAI Radar 的数据交换文件，不是 CC Switch 原生导入文件。CC Switch 原生的批量导入能力请使用 ccswitch:// 深度链接。",
             "provider_name": "Chutes.ai",
             "target_app": "opencode",
-            "base_url": "https://api.chutes.ai/v1",
+            "base_url": "https://llm.chutes.ai/v1",
             "model_id": "deepseek-ai/DeepSeek-R1",
             "protocols": [],
             "api_key": null
@@ -1241,7 +1241,7 @@
             {
               "key": "endpoint",
               "label": "Base URL",
-              "value": "https://api.chutes.ai/v1",
+              "value": "https://llm.chutes.ai/v1",
               "required": true,
               "hint": "API 端点地址；Radar 已检查 /v1 拼接规则，不会重复拼接",
               "secret": false,
@@ -1280,7 +1280,7 @@
             "notice": "这是 FreeAI Radar 的数据交换文件，不是 CC Switch 原生导入文件。CC Switch 原生的批量导入能力请使用 ccswitch:// 深度链接。",
             "provider_name": "Chutes.ai",
             "target_app": "openclaw",
-            "base_url": "https://api.chutes.ai/v1",
+            "base_url": "https://llm.chutes.ai/v1",
             "model_id": "deepseek-ai/DeepSeek-R1",
             "protocols": [],
             "api_key": null
@@ -7762,7 +7762,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash",
+              "value": "deepseek-v4.1-flash-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -7793,7 +7793,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "claude",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash",
+            "model_id": "deepseek-v4.1-flash-free",
             "protocols": [],
             "api_key": null
           },
@@ -7846,7 +7846,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash",
+              "value": "deepseek-v4.1-flash-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -7877,7 +7877,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "codex",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash",
+            "model_id": "deepseek-v4.1-flash-free",
             "protocols": [],
             "api_key": null
           },
@@ -7930,7 +7930,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash",
+              "value": "deepseek-v4.1-flash-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -7961,7 +7961,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "gemini",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash",
+            "model_id": "deepseek-v4.1-flash-free",
             "protocols": [],
             "api_key": null
           },
@@ -8014,7 +8014,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash",
+              "value": "deepseek-v4.1-flash-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -8045,7 +8045,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "opencode",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash",
+            "model_id": "deepseek-v4.1-flash-free",
             "protocols": [],
             "api_key": null
           },
@@ -8098,7 +8098,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash",
+              "value": "deepseek-v4.1-flash-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -8129,7 +8129,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "openclaw",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash",
+            "model_id": "deepseek-v4.1-flash-free",
             "protocols": [],
             "api_key": null
           },
