@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09T11:40:56Z",
+  "data_cutoff": "2026-12-09T11:40:55Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 4,
+    "success_rate_percent": 80.0
+  },
+  "counts": {
+    "new": 4,
+    "important": 0,
+    "pending": 4,
+    "total": 4
+  },
+  "new_entries": [
+    {
+      "id": "ch_a9d7fb0b8dc2b4a2",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_9ebc035168167639",
+      "subject_label": "DeepSeek V4.1 Flash (Uncensored Fast)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "DeepSeek V4.1 Flash (Uncensored Fast)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_d52d89665b260821",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_246d6f89142fd7ac",
+      "subject_label": "DeepSeek V4.1 Flash (Uncensored)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "DeepSeek V4.1 Flash (Uncensored)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_58e19e13cecfb999",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_5a18e84a31777faa",
+      "subject_label": "GLM-5.3 (Uncensored)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "GLM-5.3 (Uncensored)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_c0527d01cfcbaca5",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_b35d222c7b07a367",
+      "subject_label": "Kimi K3.1 Pro (Uncensored)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Kimi K3.1 Pro (Uncensored)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [],
+  "pending": [
+    {
+      "id": "ch_a9d7fb0b8dc2b4a2",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_9ebc035168167639",
+      "subject_label": "DeepSeek V4.1 Flash (Uncensored Fast)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "DeepSeek V4.1 Flash (Uncensored Fast)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_d52d89665b260821",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_246d6f89142fd7ac",
+      "subject_label": "DeepSeek V4.1 Flash (Uncensored)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "DeepSeek V4.1 Flash (Uncensored)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_58e19e13cecfb999",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_5a18e84a31777faa",
+      "subject_label": "GLM-5.3 (Uncensored)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "GLM-5.3 (Uncensored)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_c0527d01cfcbaca5",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_b35d222c7b07a367",
+      "subject_label": "Kimi K3.1 Pro (Uncensored)",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Kimi K3.1 Pro (Uncensored)",
+      "detected_at": "2026-12-09T11:40:55Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ]
+}
