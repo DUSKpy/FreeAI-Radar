@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T14:35:29Z",
+  "data_cutoff": "2026-12-10T14:35:28Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 4,
+    "success_rate_percent": 80.0
+  },
+  "counts": {
+    "new": 1,
+    "important": 2,
+    "pending": 3,
+    "total": 3
+  },
+  "new_entries": [
+    {
+      "id": "ch_9698c1ffca7d35f5",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_06edf4b3bd5d6f8a",
+      "subject_label": "Muse Ember 1.1 Free",
+      "provider_id": "p_opencode-zen",
+      "field": "model_id",
+      "old": null,
+      "new": "muse-ember-1.1-free",
+      "detected_at": "2026-12-10T14:35:28Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [
+    {
+      "id": "ch_3accea3000cba38c",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_4513add048c39799",
+      "subject_label": "nvidia/nemotron-3.5-embed-1b",
+      "provider_id": "p_nvidia",
+      "field": "model_id",
+      "old": "nvidia/nemotron-3.5-embed-1b",
+      "new": null,
+      "detected_at": "2026-12-10T14:35:28Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_84a7a64bd7adfae9",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_95a22c35f9aad280",
+      "subject_label": "Iceman Free",
+      "provider_id": "p_opencode-zen",
+      "field": "model_id",
+      "old": "iceman-free",
+      "new": null,
+      "detected_at": "2026-12-10T14:35:28Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ],
+  "pending": [
+    {
+      "id": "ch_9698c1ffca7d35f5",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_06edf4b3bd5d6f8a",
+      "subject_label": "Muse Ember 1.1 Free",
+      "provider_id": "p_opencode-zen",
+      "field": "model_id",
+      "old": null,
+      "new": "muse-ember-1.1-free",
+      "detected_at": "2026-12-10T14:35:28Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_3accea3000cba38c",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_4513add048c39799",
+      "subject_label": "nvidia/nemotron-3.5-embed-1b",
+      "provider_id": "p_nvidia",
+      "field": "model_id",
+      "old": "nvidia/nemotron-3.5-embed-1b",
+      "new": null,
+      "detected_at": "2026-12-10T14:35:28Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_84a7a64bd7adfae9",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_95a22c35f9aad280",
+      "subject_label": "Iceman Free",
+      "provider_id": "p_opencode-zen",
+      "field": "model_id",
+      "old": "iceman-free",
+      "new": null,
+      "detected_at": "2026-12-10T14:35:28Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ]
+}
