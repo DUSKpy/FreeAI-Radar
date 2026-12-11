@@ -7762,7 +7762,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash-free",
+              "value": "flint-v1.1-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -7793,7 +7793,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "claude",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash-free",
+            "model_id": "flint-v1.1-free",
             "protocols": [],
             "api_key": null
           },
@@ -7846,7 +7846,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash-free",
+              "value": "flint-v1.1-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -7877,7 +7877,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "codex",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash-free",
+            "model_id": "flint-v1.1-free",
             "protocols": [],
             "api_key": null
           },
@@ -7930,7 +7930,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash-free",
+              "value": "flint-v1.1-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -7961,7 +7961,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "gemini",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash-free",
+            "model_id": "flint-v1.1-free",
             "protocols": [],
             "api_key": null
           },
@@ -8014,7 +8014,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash-free",
+              "value": "flint-v1.1-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -8045,7 +8045,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "opencode",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash-free",
+            "model_id": "flint-v1.1-free",
             "protocols": [],
             "api_key": null
           },
@@ -8098,7 +8098,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "deepseek-v4.1-flash-free",
+              "value": "flint-v1.1-free",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -8129,7 +8129,7 @@
             "provider_name": "OpenCode Zen",
             "target_app": "openclaw",
             "base_url": "https://opencode.ai/zen/v1",
-            "model_id": "deepseek-v4.1-flash-free",
+            "model_id": "flint-v1.1-free",
             "protocols": [],
             "api_key": null
           },

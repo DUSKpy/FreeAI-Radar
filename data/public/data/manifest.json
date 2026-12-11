@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "dataset_version": "sha256:237f4057c05f586440658b64bcb093e436c8690dd13a3c59fc1ca3a77b8374b8",
-  "changes_version": "sha256:2fcdb5bd181ab56ff0481fcca4e73b82ffe512b7cbd97f39a44e4ce394d764e9",
+  "dataset_version": "sha256:5925dab5fe51b3c79c4847a98aa5f617765823996d14dff3c4f958c267943ab6",
+  "changes_version": "sha256:f6839927926fa6e43d26c77d87a3d58936d5ba250703d3f812ebf7d39066d5e3",
   "build_commit": "unknown-local-build",
-  "generated_at": "2026-12-10T14:35:29Z",
-  "last_successful_collection_at": "2026-12-10T14:35:28Z",
+  "generated_at": "2026-12-11T15:23:18Z",
+  "last_successful_collection_at": "2026-12-11T15:23:17Z",
   "last_complete_collection_at": "2026-11-02T06:24:30Z",
-  "catalog_url": "/FreeAI-Radar/data/catalog.237f4057c05f5864.json",
-  "changes_url": "/FreeAI-Radar/data/changes.2fcdb5bd181ab56f.json",
+  "catalog_url": "/FreeAI-Radar/data/catalog.5925dab5fe51b3c7.json",
+  "changes_url": "/FreeAI-Radar/data/changes.f6839927926fa6e4.json",
   "reports": [
+    "/FreeAI-Radar/data/reports/2026-12-11.md",
     "/FreeAI-Radar/data/reports/2026-12-10.md",
     "/FreeAI-Radar/data/reports/2026-12-09.md",
     "/FreeAI-Radar/data/reports/2026-12-08.md",
     "/FreeAI-Radar/data/reports/2026-12-07.md",
     "/FreeAI-Radar/data/reports/2026-12-06.md",
-    "/FreeAI-Radar/data/reports/2026-12-05.md",
-    "/FreeAI-Radar/data/reports/2026-12-04.md"
+    "/FreeAI-Radar/data/reports/2026-12-05.md"
   ],
   "sources": [
     {
@@ -24,8 +24,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-10T14:35:28Z",
-      "last_success_at": "2026-12-10T14:35:28Z",
+      "last_attempt_at": "2026-12-11T15:23:17Z",
+      "last_success_at": "2026-12-11T15:23:17Z",
       "record_count": 63,
       "error": null
     },
@@ -35,9 +35,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-10T14:35:28Z",
-      "last_success_at": "2026-12-10T14:35:28Z",
-      "record_count": 250,
+      "last_attempt_at": "2026-12-11T15:23:17Z",
+      "last_success_at": "2026-12-11T15:23:17Z",
+      "record_count": 252,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-10T14:35:28Z",
+      "last_attempt_at": "2026-12-11T15:23:17Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -57,8 +57,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-10T14:35:28Z",
-      "last_success_at": "2026-12-10T14:35:28Z",
+      "last_attempt_at": "2026-12-11T15:23:17Z",
+      "last_success_at": "2026-12-11T15:23:17Z",
       "record_count": 0,
       "error": null
     },
@@ -68,8 +68,8 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-10T14:35:28Z",
-      "last_success_at": "2026-12-10T14:35:28Z",
+      "last_attempt_at": "2026-12-11T15:23:17Z",
+      "last_success_at": "2026-12-11T15:23:17Z",
       "record_count": 0,
       "error": null
     }
@@ -77,23 +77,23 @@
   "counts": {
     "providers": 24,
     "models": 223,
-    "offers": 286,
+    "offers": 288,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 3
+    "changes_today": 2
   },
   "collection": {
     "job_type": "collect",
     "outcome": "partial",
-    "started_at": "2026-12-10T14:35:28Z",
-    "finished_at": "2026-12-10T14:35:29Z",
+    "started_at": "2026-12-11T15:23:17Z",
+    "finished_at": "2026-12-11T15:23:18Z",
     "counts": {
-      "candidates": 313,
+      "candidates": 315,
       "providers": 24,
       "models": 223,
-      "offers": 286,
+      "offers": 288,
       "claims": 236,
-      "changes": 3
+      "changes": 2
     }
   },
   "state": {
