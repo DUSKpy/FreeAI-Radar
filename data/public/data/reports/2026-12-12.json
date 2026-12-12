@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T14:55:02Z",
+  "data_cutoff": "2026-12-12T14:54:58Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 4,
+    "success_rate_percent": 80.0
+  },
+  "counts": {
+    "new": 2,
+    "important": 0,
+    "pending": 2,
+    "total": 2
+  },
+  "new_entries": [
+    {
+      "id": "ch_92c8b70f2217daa6",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_faa3f0f1cee5415b",
+      "subject_label": "Inola Decider Mini",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Inola Decider Mini",
+      "detected_at": "2026-12-12T14:54:58Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_c7114077dd2a8b80",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_0dbc81e7ac9d4e30",
+      "subject_label": "Meta: Muse Ember 1.1 (free)",
+      "provider_id": "p_openrouter",
+      "field": "model_id",
+      "old": null,
+      "new": "meta/muse-ember-1.1:free",
+      "detected_at": "2026-12-12T14:54:58Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [],
+  "pending": [
+    {
+      "id": "ch_92c8b70f2217daa6",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_faa3f0f1cee5415b",
+      "subject_label": "Inola Decider Mini",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Inola Decider Mini",
+      "detected_at": "2026-12-12T14:54:58Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_c7114077dd2a8b80",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_0dbc81e7ac9d4e30",
+      "subject_label": "Meta: Muse Ember 1.1 (free)",
+      "provider_id": "p_openrouter",
+      "field": "model_id",
+      "old": null,
+      "new": "meta/muse-ember-1.1:free",
+      "detected_at": "2026-12-12T14:54:58Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    }
+  ]
+}
