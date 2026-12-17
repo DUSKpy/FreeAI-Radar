@@ -1,0 +1,112 @@
+{
+  "date": "2026-12-17",
+  "generated_at": "2026-12-17T06:06:37Z",
+  "data_cutoff": "2026-12-17T06:06:36Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 4,
+    "success_rate_percent": 80.0
+  },
+  "counts": {
+    "new": 1,
+    "important": 2,
+    "pending": 3,
+    "total": 3
+  },
+  "new_entries": [
+    {
+      "id": "ch_8370e6913864d0cd",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_f049d35acb7c03f3",
+      "subject_label": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+      "provider_id": "p_cloudflare",
+      "field": "model_id",
+      "old": null,
+      "new": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+      "detected_at": "2026-12-17T06:06:36Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [
+    {
+      "id": "ch_ab6c773f52380255",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_5b4f7d458e339cc8",
+      "subject_label": "@cf/zai-org/glm-5.3",
+      "provider_id": "p_cloudflare",
+      "field": "model_id",
+      "old": "@cf/zai-org/glm-5.3",
+      "new": null,
+      "detected_at": "2026-12-17T06:06:36Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_c19369b272c2631f",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_0dbc81e7ac9d4e30",
+      "subject_label": "Meta: Muse Ember 1.1 (free)",
+      "provider_id": "p_openrouter",
+      "field": "model_id",
+      "old": "meta/muse-ember-1.1:free",
+      "new": null,
+      "detected_at": "2026-12-17T06:06:36Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ],
+  "pending": [
+    {
+      "id": "ch_8370e6913864d0cd",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_f049d35acb7c03f3",
+      "subject_label": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+      "provider_id": "p_cloudflare",
+      "field": "model_id",
+      "old": null,
+      "new": "@cf/deepseek-ai/deepseek-v4.1-flash-1214",
+      "detected_at": "2026-12-17T06:06:36Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_ab6c773f52380255",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_5b4f7d458e339cc8",
+      "subject_label": "@cf/zai-org/glm-5.3",
+      "provider_id": "p_cloudflare",
+      "field": "model_id",
+      "old": "@cf/zai-org/glm-5.3",
+      "new": null,
+      "detected_at": "2026-12-17T06:06:36Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_c19369b272c2631f",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_0dbc81e7ac9d4e30",
+      "subject_label": "Meta: Muse Ember 1.1 (free)",
+      "provider_id": "p_openrouter",
+      "field": "model_id",
+      "old": "meta/muse-ember-1.1:free",
+      "new": null,
+      "detected_at": "2026-12-17T06:06:36Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ]
+}

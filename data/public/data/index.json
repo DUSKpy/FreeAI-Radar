@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T11:48:35Z",
-  "dataset_version": "sha256:680423369359d6f67daaba85ee605d7ff2247e5f2dd1003b6f41951aedb4ea8a",
-  "changes_version": "sha256:3c0be6286dea25bf85631dd0ebc540419b9c58865cd1b4c1357fc49e678e38e1",
+  "generated_at": "2026-12-17T06:06:37Z",
+  "dataset_version": "sha256:f7810a7e34dcf5a84bf8313347f7de7379d8d8a88771966bac73c505a3cb5f8b",
+  "changes_version": "sha256:c8e0328d3c88de4fbebffa583835cea8934a228c9b850215c7d07fdedfb4bac0",
   "counts": {
     "providers": 24,
     "models": 228,
     "offers": 293,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 5
+    "changes_today": 3
   },
   "sources": [
     {
@@ -18,8 +18,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 63,
       "error": null
     },
@@ -29,8 +29,8 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 261,
       "error": null
     },
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 0,
       "error": null
     },
@@ -62,13 +62,17 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 0,
       "error": null
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-17",
+      "url": "data/reports/2026-12-17.md"
+    },
     {
       "date": "2026-12-16",
       "url": "data/reports/2026-12-16.md"
@@ -92,45 +96,9 @@
     {
       "date": "2026-12-09",
       "url": "data/reports/2026-12-09.md"
-    },
-    {
-      "date": "2026-12-08",
-      "url": "data/reports/2026-12-08.md"
     }
   ],
   "recent_changes": [
-    {
-      "id": "ch_d1451c123db31f52",
-      "subject_type": "model",
-      "subject_id": "m_dec6cb4af8b18342",
-      "subject_label": "DeepSeek: DeepSeek V4 Flash 0731 (free)",
-      "provider_id": "p_openrouter",
-      "field": "model_id",
-      "old_value": null,
-      "new_value": "deepseek/deepseek-v4-flash-0731:free",
-      "change_type": "new_model",
-      "detected_at": "2026-09-18T04:52:54Z",
-      "observed_at": "2026-09-18T04:52:54Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": null
-    },
-    {
-      "id": "ch_ce4a24c36d2af9da",
-      "subject_type": "model",
-      "subject_id": "m_5b0d40eaaf5443da",
-      "subject_label": "inclusionAI: Ling 3.0 Flash Fin (free)",
-      "provider_id": "p_openrouter",
-      "field": "model_id",
-      "old_value": "inclusionai/ling-3.0-flash-fin:free",
-      "new_value": null,
-      "change_type": "missing_from_source",
-      "detected_at": "2026-09-18T04:52:54Z",
-      "observed_at": "2026-09-18T04:52:54Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": "no longer listed by this source; not a confirmed shutdown"
-    },
     {
       "id": "ch_a23f83f85463e7ba",
       "subject_type": "model",
@@ -3292,6 +3260,38 @@
       "field": "model_id",
       "old_value": null,
       "new_value": "Mistral Large 3",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_007d95620296496d",
+      "subject_type": "model",
+      "subject_id": "m_81adff1ef17502a1",
+      "subject_label": "Qwen3.7 Plus",
+      "provider_id": "p_qwen-alibaba",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "Qwen3.7 Plus",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_1a5390c0143d9a9c",
+      "subject_type": "model",
+      "subject_id": "m_8c0aa7cba0661ee3",
+      "subject_label": "Qwen3.8 Flash",
+      "provider_id": "p_qwen-alibaba",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "Qwen3.8 Flash",
       "change_type": "new_model",
       "detected_at": "2026-10-14T05:02:49Z",
       "observed_at": "2026-10-14T05:02:49Z",

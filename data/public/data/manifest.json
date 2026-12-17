@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "dataset_version": "sha256:680423369359d6f67daaba85ee605d7ff2247e5f2dd1003b6f41951aedb4ea8a",
-  "changes_version": "sha256:3c0be6286dea25bf85631dd0ebc540419b9c58865cd1b4c1357fc49e678e38e1",
+  "dataset_version": "sha256:f7810a7e34dcf5a84bf8313347f7de7379d8d8a88771966bac73c505a3cb5f8b",
+  "changes_version": "sha256:c8e0328d3c88de4fbebffa583835cea8934a228c9b850215c7d07fdedfb4bac0",
   "build_commit": "unknown-local-build",
-  "generated_at": "2026-12-16T11:48:35Z",
-  "last_successful_collection_at": "2026-12-16T11:48:34Z",
+  "generated_at": "2026-12-17T06:06:37Z",
+  "last_successful_collection_at": "2026-12-17T06:06:36Z",
   "last_complete_collection_at": "2026-11-02T06:24:30Z",
-  "catalog_url": "/FreeAI-Radar/data/catalog.680423369359d6f6.json",
-  "changes_url": "/FreeAI-Radar/data/changes.3c0be6286dea25bf.json",
+  "catalog_url": "/FreeAI-Radar/data/catalog.f7810a7e34dcf5a8.json",
+  "changes_url": "/FreeAI-Radar/data/changes.c8e0328d3c88de4f.json",
   "reports": [
+    "/FreeAI-Radar/data/reports/2026-12-17.md",
     "/FreeAI-Radar/data/reports/2026-12-16.md",
     "/FreeAI-Radar/data/reports/2026-12-14.md",
     "/FreeAI-Radar/data/reports/2026-12-12.md",
     "/FreeAI-Radar/data/reports/2026-12-11.md",
     "/FreeAI-Radar/data/reports/2026-12-10.md",
-    "/FreeAI-Radar/data/reports/2026-12-09.md",
-    "/FreeAI-Radar/data/reports/2026-12-08.md"
+    "/FreeAI-Radar/data/reports/2026-12-09.md"
   ],
   "sources": [
     {
@@ -24,8 +24,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 63,
       "error": null
     },
@@ -35,8 +35,8 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 261,
       "error": null
     },
@@ -46,7 +46,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -57,8 +57,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 0,
       "error": null
     },
@@ -68,8 +68,8 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-16T11:48:34Z",
-      "last_success_at": "2026-12-16T11:48:34Z",
+      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_success_at": "2026-12-17T06:06:36Z",
       "record_count": 0,
       "error": null
     }
@@ -80,20 +80,20 @@
     "offers": 293,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 5
+    "changes_today": 3
   },
   "collection": {
     "job_type": "collect",
     "outcome": "partial",
-    "started_at": "2026-12-16T11:48:34Z",
-    "finished_at": "2026-12-16T11:48:34Z",
+    "started_at": "2026-12-17T06:06:36Z",
+    "finished_at": "2026-12-17T06:06:37Z",
     "counts": {
       "candidates": 324,
       "providers": 24,
       "models": 228,
       "offers": 293,
       "claims": 236,
-      "changes": 0
+      "changes": 3
     }
   },
   "state": {
