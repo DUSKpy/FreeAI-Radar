@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-17T06:06:37Z",
-  "dataset_version": "sha256:f7810a7e34dcf5a84bf8313347f7de7379d8d8a88771966bac73c505a3cb5f8b",
-  "changes_version": "sha256:c8e0328d3c88de4fbebffa583835cea8934a228c9b850215c7d07fdedfb4bac0",
+  "generated_at": "2026-12-18T05:36:51Z",
+  "dataset_version": "sha256:17576cab14aa60574c5b2707121c5be8a4e4e0a11b0d48b03da18e93c0066b8c",
+  "changes_version": "sha256:d88d47bb6f164ac1a4ac2894e2cc4c05d4a73ec633ac935de0c89a82dbe5a462",
   "counts": {
     "providers": 24,
     "models": 228,
     "offers": 293,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 3
+    "changes_today": 0
   },
   "sources": [
     {
@@ -18,8 +18,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:06:36Z",
-      "last_success_at": "2026-12-17T06:06:36Z",
+      "last_attempt_at": "2026-12-18T05:36:49Z",
+      "last_success_at": "2026-12-18T05:36:49Z",
       "record_count": 63,
       "error": null
     },
@@ -29,8 +29,8 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:06:36Z",
-      "last_success_at": "2026-12-17T06:06:36Z",
+      "last_attempt_at": "2026-12-18T05:36:49Z",
+      "last_success_at": "2026-12-18T05:36:49Z",
       "record_count": 261,
       "error": null
     },
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-17T06:06:36Z",
+      "last_attempt_at": "2026-12-18T05:36:49Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:06:36Z",
-      "last_success_at": "2026-12-17T06:06:36Z",
+      "last_attempt_at": "2026-12-18T05:36:49Z",
+      "last_success_at": "2026-12-18T05:36:49Z",
       "record_count": 0,
       "error": null
     },
@@ -62,8 +62,8 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-17T06:06:36Z",
-      "last_success_at": "2026-12-17T06:06:36Z",
+      "last_attempt_at": "2026-12-18T05:36:49Z",
+      "last_success_at": "2026-12-18T05:36:49Z",
       "record_count": 0,
       "error": null
     }
@@ -99,38 +99,6 @@
     }
   ],
   "recent_changes": [
-    {
-      "id": "ch_a23f83f85463e7ba",
-      "subject_type": "model",
-      "subject_id": "m_5b0d40eaaf5443da",
-      "subject_label": "inclusionAI: Ling 3.0 Flash Fin (free)",
-      "provider_id": "p_openrouter",
-      "field": "model_id",
-      "old_value": null,
-      "new_value": "inclusionai/ling-3.0-flash-fin:free",
-      "change_type": "new_model",
-      "detected_at": "2026-09-19T04:44:52Z",
-      "observed_at": "2026-09-19T04:44:52Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": null
-    },
-    {
-      "id": "ch_9e4fa9856dd98001",
-      "subject_type": "model",
-      "subject_id": "m_dec6cb4af8b18342",
-      "subject_label": "DeepSeek: DeepSeek V4 Flash 0731 (free)",
-      "provider_id": "p_openrouter",
-      "field": "model_id",
-      "old_value": "deepseek/deepseek-v4-flash-0731:free",
-      "new_value": null,
-      "change_type": "missing_from_source",
-      "detected_at": "2026-09-19T04:44:52Z",
-      "observed_at": "2026-09-19T04:44:52Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": "no longer listed by this source; not a confirmed shutdown"
-    },
     {
       "id": "ch_20793b6e9e950107",
       "subject_type": "model",
@@ -3292,6 +3260,38 @@
       "field": "model_id",
       "old_value": null,
       "new_value": "Qwen3.8 Flash",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_1c1be1afe8610875",
+      "subject_type": "model",
+      "subject_id": "m_bc74a1772eb58935",
+      "subject_label": "Gemini 4 Argon",
+      "provider_id": "p_rate-limits-gemini-api-google-ai-for-developers",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "Gemini 4 Argon",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "google",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_7de9d363a3709749",
+      "subject_type": "model",
+      "subject_id": "m_7b41e8cc0152d2fd",
+      "subject_label": "Gemma 4 31B IT",
+      "provider_id": "p_requesty",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "Gemma 4 31B IT",
       "change_type": "new_model",
       "detected_at": "2026-10-14T05:02:49Z",
       "observed_at": "2026-10-14T05:02:49Z",
