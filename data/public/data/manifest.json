@@ -1,12 +1,12 @@
 {
   "schema_version": 1,
-  "dataset_version": "sha256:17576cab14aa60574c5b2707121c5be8a4e4e0a11b0d48b03da18e93c0066b8c",
+  "dataset_version": "sha256:eed4b352bf4346d84bcd386bece884a1780e5eada9f729b359464338a74d0ef3",
   "changes_version": "sha256:d88d47bb6f164ac1a4ac2894e2cc4c05d4a73ec633ac935de0c89a82dbe5a462",
   "build_commit": "unknown-local-build",
-  "generated_at": "2026-12-18T05:36:51Z",
-  "last_successful_collection_at": "2026-12-18T05:36:49Z",
+  "generated_at": "2026-12-19T05:27:23Z",
+  "last_successful_collection_at": "2026-12-19T05:27:22Z",
   "last_complete_collection_at": "2026-11-02T06:24:30Z",
-  "catalog_url": "/FreeAI-Radar/data/catalog.17576cab14aa6057.json",
+  "catalog_url": "/FreeAI-Radar/data/catalog.eed4b352bf4346d8.json",
   "changes_url": "/FreeAI-Radar/data/changes.d88d47bb6f164ac1.json",
   "reports": [
     "/FreeAI-Radar/data/reports/2026-12-17.md",
@@ -24,8 +24,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:36:49Z",
-      "last_success_at": "2026-12-18T05:36:49Z",
+      "last_attempt_at": "2026-12-19T05:27:22Z",
+      "last_success_at": "2026-12-19T05:27:22Z",
       "record_count": 63,
       "error": null
     },
@@ -35,8 +35,8 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:36:49Z",
-      "last_success_at": "2026-12-18T05:36:49Z",
+      "last_attempt_at": "2026-12-19T05:27:22Z",
+      "last_success_at": "2026-12-19T05:27:22Z",
       "record_count": 261,
       "error": null
     },
@@ -46,7 +46,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-18T05:36:49Z",
+      "last_attempt_at": "2026-12-19T05:27:22Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -57,8 +57,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:36:49Z",
-      "last_success_at": "2026-12-18T05:36:49Z",
+      "last_attempt_at": "2026-12-19T05:27:22Z",
+      "last_success_at": "2026-12-19T05:27:22Z",
       "record_count": 0,
       "error": null
     },
@@ -68,8 +68,8 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-18T05:36:49Z",
-      "last_success_at": "2026-12-18T05:36:49Z",
+      "last_attempt_at": "2026-12-19T05:27:22Z",
+      "last_success_at": "2026-12-19T05:27:22Z",
       "record_count": 0,
       "error": null
     }
@@ -85,14 +85,14 @@
   "collection": {
     "job_type": "collect",
     "outcome": "partial",
-    "started_at": "2026-12-18T05:36:49Z",
-    "finished_at": "2026-12-18T05:36:51Z",
+    "started_at": "2026-12-19T05:27:22Z",
+    "finished_at": "2026-12-19T05:27:23Z",
     "counts": {
       "candidates": 324,
       "providers": 24,
       "models": 228,
       "offers": 293,
-      "claims": 236,
+      "claims": 232,
       "changes": 0
     }
   },
