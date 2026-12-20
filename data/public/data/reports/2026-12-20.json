@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T05:17:50Z",
+  "data_cutoff": "2026-12-20T05:17:48Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 4,
+    "success_rate_percent": 80.0
+  },
+  "counts": {
+    "new": 2,
+    "important": 0,
+    "pending": 2,
+    "total": 2
+  },
+  "new_entries": [
+    {
+      "id": "ch_ca4264bd957a8b96",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_0d70aa1335ba7957",
+      "subject_label": "GPT-4.1 mini",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "GPT-4.1 mini",
+      "detected_at": "2026-12-20T05:17:48Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_4b195b56271f274d",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_c574d4b58da5c9e2",
+      "subject_label": "GPT-4o mini",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "GPT-4o mini",
+      "detected_at": "2026-12-20T05:17:48Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [],
+  "pending": [
+    {
+      "id": "ch_ca4264bd957a8b96",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_0d70aa1335ba7957",
+      "subject_label": "GPT-4.1 mini",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "GPT-4.1 mini",
+      "detected_at": "2026-12-20T05:17:48Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_4b195b56271f274d",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_c574d4b58da5c9e2",
+      "subject_label": "GPT-4o mini",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "GPT-4o mini",
+      "detected_at": "2026-12-20T05:17:48Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ]
+}
