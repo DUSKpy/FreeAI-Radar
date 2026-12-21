@@ -3482,7 +3482,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "gemini-3.7-flash",
+              "value": "gemini-3.8-flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -3513,7 +3513,7 @@
             "provider_name": "Google Gemini",
             "target_app": "claude",
             "base_url": "https://generativelanguage.googleapis.com/v1beta",
-            "model_id": "gemini-3.7-flash",
+            "model_id": "gemini-3.8-flash",
             "protocols": [],
             "api_key": null
           },
@@ -3566,7 +3566,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "gemini-3.7-flash",
+              "value": "gemini-3.8-flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -3597,7 +3597,7 @@
             "provider_name": "Google Gemini",
             "target_app": "codex",
             "base_url": "https://generativelanguage.googleapis.com/v1beta",
-            "model_id": "gemini-3.7-flash",
+            "model_id": "gemini-3.8-flash",
             "protocols": [],
             "api_key": null
           },
@@ -3650,7 +3650,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "gemini-3.7-flash",
+              "value": "gemini-3.8-flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -3681,7 +3681,7 @@
             "provider_name": "Google Gemini",
             "target_app": "gemini",
             "base_url": "https://generativelanguage.googleapis.com/v1beta",
-            "model_id": "gemini-3.7-flash",
+            "model_id": "gemini-3.8-flash",
             "protocols": [],
             "api_key": null
           },
@@ -3734,7 +3734,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "gemini-3.7-flash",
+              "value": "gemini-3.8-flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -3765,7 +3765,7 @@
             "provider_name": "Google Gemini",
             "target_app": "opencode",
             "base_url": "https://generativelanguage.googleapis.com/v1beta",
-            "model_id": "gemini-3.7-flash",
+            "model_id": "gemini-3.8-flash",
             "protocols": [],
             "api_key": null
           },
@@ -3818,7 +3818,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "gemini-3.7-flash",
+              "value": "gemini-3.8-flash",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -3849,7 +3849,7 @@
             "provider_name": "Google Gemini",
             "target_app": "openclaw",
             "base_url": "https://generativelanguage.googleapis.com/v1beta",
-            "model_id": "gemini-3.7-flash",
+            "model_id": "gemini-3.8-flash",
             "protocols": [],
             "api_key": null
           },

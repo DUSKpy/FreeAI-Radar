@@ -1,0 +1,172 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T05:54:00Z",
+  "data_cutoff": "2026-12-21T05:53:59Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 4,
+    "success_rate_percent": 80.0
+  },
+  "counts": {
+    "new": 2,
+    "important": 3,
+    "pending": 5,
+    "total": 5
+  },
+  "new_entries": [
+    {
+      "id": "ch_62c7f537c126a63f",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_d29d7d4849be1ab8",
+      "subject_label": "Gemini Helium",
+      "provider_id": "p_google-ai-studio",
+      "field": "model_id",
+      "old": null,
+      "new": "gemini-helium",
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_eb1628dfcceeac99",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_0634e71c042a2e7b",
+      "subject_label": "DeepSeek V4.1 Flash Uncensored",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "DeepSeek V4.1 Flash Uncensored",
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [
+    {
+      "id": "ch_a63c1b71087efb61",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_4c36480e2c2d17cf",
+      "subject_label": "Mercury 2",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "Mercury 2",
+      "new": null,
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_3f0e42d9dbab0f69",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_2dd76a2c22432e0f",
+      "subject_label": "Mercury 2.5",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "Mercury 2.5",
+      "new": null,
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_100047dd4ac67d35",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_a5fda6734eb54532",
+      "subject_label": "Mercury 3",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "Mercury 3",
+      "new": null,
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ],
+  "pending": [
+    {
+      "id": "ch_62c7f537c126a63f",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_d29d7d4849be1ab8",
+      "subject_label": "Gemini Helium",
+      "provider_id": "p_google-ai-studio",
+      "field": "model_id",
+      "old": null,
+      "new": "gemini-helium",
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "freellm-net",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_eb1628dfcceeac99",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_0634e71c042a2e7b",
+      "subject_label": "DeepSeek V4.1 Flash Uncensored",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "DeepSeek V4.1 Flash Uncensored",
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_a63c1b71087efb61",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_4c36480e2c2d17cf",
+      "subject_label": "Mercury 2",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "Mercury 2",
+      "new": null,
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_3f0e42d9dbab0f69",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_2dd76a2c22432e0f",
+      "subject_label": "Mercury 2.5",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "Mercury 2.5",
+      "new": null,
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_100047dd4ac67d35",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_a5fda6734eb54532",
+      "subject_label": "Mercury 3",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "Mercury 3",
+      "new": null,
+      "detected_at": "2026-12-21T05:53:59Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ]
+}

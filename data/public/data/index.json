@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T05:17:50Z",
-  "dataset_version": "sha256:5e1fdee29eb39a76c0f9f4794a7212a093bc547d879ae026129fd08613ec6180",
-  "changes_version": "sha256:a6a02790fc14fcde4f2024c28ad76d84937996cb8c597ab4f46a786a1f9c8cab",
+  "generated_at": "2026-12-21T05:54:00Z",
+  "dataset_version": "sha256:15ebb73ec834afe1d0a7f38e0e75391bd926b762542635832fbbd1b19798c0e7",
+  "changes_version": "sha256:d64cd2cb6ab6cff1d37e70557dc706df0a08967938621076bb514b4cb30e1532",
   "counts": {
     "providers": 24,
-    "models": 231,
-    "offers": 297,
+    "models": 229,
+    "offers": 295,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 2
+    "changes_today": 5
   },
   "sources": [
     {
@@ -18,8 +18,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:17:48Z",
-      "last_success_at": "2026-12-20T05:17:48Z",
+      "last_attempt_at": "2026-12-21T05:53:59Z",
+      "last_success_at": "2026-12-21T05:53:59Z",
       "record_count": 63,
       "error": null
     },
@@ -29,9 +29,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:17:48Z",
-      "last_success_at": "2026-12-20T05:17:48Z",
-      "record_count": 265,
+      "last_attempt_at": "2026-12-21T05:53:59Z",
+      "last_success_at": "2026-12-21T05:53:59Z",
+      "record_count": 262,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-20T05:17:48Z",
+      "last_attempt_at": "2026-12-21T05:53:59Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:17:48Z",
-      "last_success_at": "2026-12-20T05:17:48Z",
+      "last_attempt_at": "2026-12-21T05:53:59Z",
+      "last_success_at": "2026-12-21T05:53:59Z",
       "record_count": 0,
       "error": null
     },
@@ -62,13 +62,17 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-20T05:17:48Z",
-      "last_success_at": "2026-12-20T05:17:48Z",
+      "last_attempt_at": "2026-12-21T05:53:59Z",
+      "last_success_at": "2026-12-21T05:53:59Z",
       "record_count": 0,
       "error": null
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-21",
+      "url": "data/reports/2026-12-21.md"
+    },
     {
       "date": "2026-12-20",
       "url": "data/reports/2026-12-20.md"
@@ -92,45 +96,9 @@
     {
       "date": "2026-12-11",
       "url": "data/reports/2026-12-11.md"
-    },
-    {
-      "date": "2026-12-10",
-      "url": "data/reports/2026-12-10.md"
     }
   ],
   "recent_changes": [
-    {
-      "id": "ch_20793b6e9e950107",
-      "subject_type": "model",
-      "subject_id": "m_9dc656e3de838316",
-      "subject_label": "GLM-4.6V-Flash",
-      "provider_id": "p_z-ai-zhipu-ai",
-      "field": "model_id",
-      "old_value": null,
-      "new_value": "glm-4.6v-flash",
-      "change_type": "new_model",
-      "detected_at": "2026-09-22T05:08:27Z",
-      "observed_at": "2026-09-22T05:08:27Z",
-      "source_id": "freellm-net",
-      "confirmed": false,
-      "note": null
-    },
-    {
-      "id": "ch_39e81242e979f307",
-      "subject_type": "model",
-      "subject_id": "m_717df8933092ee8e",
-      "subject_label": "GLM-4.6V-Flash",
-      "provider_id": "p_z-ai-zhipu-ai",
-      "field": "model_id",
-      "old_value": "glm-4-6v-flash",
-      "new_value": null,
-      "change_type": "missing_from_source",
-      "detected_at": "2026-09-22T05:08:27Z",
-      "observed_at": "2026-09-22T05:08:27Z",
-      "source_id": "freellm-net",
-      "confirmed": false,
-      "note": "no longer listed by this source; not a confirmed shutdown"
-    },
     {
       "id": "ch_0cea9f822584b46b",
       "subject_type": "model",
@@ -3292,6 +3260,38 @@
       "field": "model_id",
       "old_value": null,
       "new_value": "Gemma 4 31B IT",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_cb6664944a24fe1e",
+      "subject_type": "model",
+      "subject_id": "m_df08c823507de140",
+      "subject_label": "Meta Muse Glimmer 30B",
+      "provider_id": "p_requesty",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "Meta Muse Glimmer 30B",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_1b7f1297671bac9b",
+      "subject_type": "model",
+      "subject_id": "m_4d8758d508e23a2a",
+      "subject_label": "Mistral Leanstral 1.5",
+      "provider_id": "p_requesty",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "Mistral Leanstral 1.5",
       "change_type": "new_model",
       "detected_at": "2026-10-14T05:02:49Z",
       "observed_at": "2026-10-14T05:02:49Z",
