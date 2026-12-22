@@ -1,21 +1,21 @@
 {
   "schema_version": 1,
-  "dataset_version": "sha256:15ebb73ec834afe1d0a7f38e0e75391bd926b762542635832fbbd1b19798c0e7",
-  "changes_version": "sha256:d64cd2cb6ab6cff1d37e70557dc706df0a08967938621076bb514b4cb30e1532",
+  "dataset_version": "sha256:b980d0781c3c5560dbaf92283a786b4aab27a8e61d48a4aca2f408843f9d36d7",
+  "changes_version": "sha256:bd9e72a709bceea4fd3515362395054efcee40b690527d00d644d7c4649d02bb",
   "build_commit": "unknown-local-build",
-  "generated_at": "2026-12-21T05:54:00Z",
-  "last_successful_collection_at": "2026-12-21T05:53:59Z",
+  "generated_at": "2026-12-22T06:51:01Z",
+  "last_successful_collection_at": "2026-12-22T06:51:00Z",
   "last_complete_collection_at": "2026-11-02T06:24:30Z",
-  "catalog_url": "/FreeAI-Radar/data/catalog.15ebb73ec834afe1.json",
-  "changes_url": "/FreeAI-Radar/data/changes.d64cd2cb6ab6cff1.json",
+  "catalog_url": "/FreeAI-Radar/data/catalog.b980d0781c3c5560.json",
+  "changes_url": "/FreeAI-Radar/data/changes.bd9e72a709bceea4.json",
   "reports": [
+    "/FreeAI-Radar/data/reports/2026-12-22.md",
     "/FreeAI-Radar/data/reports/2026-12-21.md",
     "/FreeAI-Radar/data/reports/2026-12-20.md",
     "/FreeAI-Radar/data/reports/2026-12-17.md",
     "/FreeAI-Radar/data/reports/2026-12-16.md",
     "/FreeAI-Radar/data/reports/2026-12-14.md",
-    "/FreeAI-Radar/data/reports/2026-12-12.md",
-    "/FreeAI-Radar/data/reports/2026-12-11.md"
+    "/FreeAI-Radar/data/reports/2026-12-12.md"
   ],
   "sources": [
     {
@@ -24,8 +24,8 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-21T05:53:59Z",
-      "last_success_at": "2026-12-21T05:53:59Z",
+      "last_attempt_at": "2026-12-22T06:51:00Z",
+      "last_success_at": "2026-12-22T06:51:00Z",
       "record_count": 63,
       "error": null
     },
@@ -35,9 +35,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-21T05:53:59Z",
-      "last_success_at": "2026-12-21T05:53:59Z",
-      "record_count": 262,
+      "last_attempt_at": "2026-12-22T06:51:00Z",
+      "last_success_at": "2026-12-22T06:51:00Z",
+      "record_count": 249,
       "error": null
     },
     {
@@ -46,7 +46,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-21T05:53:59Z",
+      "last_attempt_at": "2026-12-22T06:51:00Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -57,8 +57,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-21T05:53:59Z",
-      "last_success_at": "2026-12-21T05:53:59Z",
+      "last_attempt_at": "2026-12-22T06:51:00Z",
+      "last_success_at": "2026-12-22T06:51:00Z",
       "record_count": 0,
       "error": null
     },
@@ -68,32 +68,32 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-21T05:53:59Z",
-      "last_success_at": "2026-12-21T05:53:59Z",
+      "last_attempt_at": "2026-12-22T06:51:00Z",
+      "last_success_at": "2026-12-22T06:51:00Z",
       "record_count": 0,
       "error": null
     }
   ],
   "counts": {
     "providers": 24,
-    "models": 229,
-    "offers": 295,
+    "models": 214,
+    "offers": 277,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 5
+    "changes_today": 40
   },
   "collection": {
     "job_type": "collect",
     "outcome": "partial",
-    "started_at": "2026-12-21T05:53:59Z",
-    "finished_at": "2026-12-21T05:54:00Z",
+    "started_at": "2026-12-22T06:51:00Z",
+    "finished_at": "2026-12-22T06:51:01Z",
     "counts": {
-      "candidates": 325,
+      "candidates": 312,
       "providers": 24,
-      "models": 229,
-      "offers": 295,
-      "claims": 232,
-      "changes": 5
+      "models": 214,
+      "offers": 277,
+      "claims": 224,
+      "changes": 40
     }
   },
   "state": {
