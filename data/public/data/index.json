@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T06:15:33Z",
-  "dataset_version": "sha256:b67aeb93f7e46a9776668a838cfbbfe5b0457d1ad6f5738e2f130934077bd228",
-  "changes_version": "sha256:69591fa2db87000d2f25b3d0bb32bfc4909d17fcedd085a7c2ede2f55503ab01",
+  "generated_at": "2026-12-24T06:22:47Z",
+  "dataset_version": "sha256:71138ae019d85bdb54bd921f7c24b4ffc2de4bda4f888411836df96c3e977c20",
+  "changes_version": "sha256:a89ff2fc14c601bda51e4da628560684bb4d80e2f95a4ff0af9bf2a87abbae0c",
   "counts": {
-    "providers": 24,
-    "models": 216,
-    "offers": 279,
+    "providers": 1,
+    "models": 155,
+    "offers": 281,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 7
+    "changes_today": 50
   },
   "sources": [
     {
@@ -17,11 +17,11 @@
       "name": "awesome-freellm-apis (GitHub README)",
       "source_family": "freellm-net",
       "enabled": true,
-      "status": "ok",
-      "last_attempt_at": "2026-12-23T06:15:32Z",
+      "status": "parse_error",
+      "last_attempt_at": "2026-12-24T06:22:45Z",
       "last_success_at": "2026-12-23T06:15:32Z",
       "record_count": 63,
-      "error": null
+      "error": "unclassified table: 21 Free Provider Directory; unclassified table: Top Free Models; tables present but zero rows extracted"
     },
     {
       "id": "free-llm-github",
@@ -29,9 +29,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-23T06:15:32Z",
-      "last_success_at": "2026-12-23T06:15:32Z",
-      "record_count": 251,
+      "last_attempt_at": "2026-12-24T06:22:45Z",
+      "last_success_at": "2026-12-24T06:22:45Z",
+      "record_count": 256,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-23T06:15:32Z",
+      "last_attempt_at": "2026-12-24T06:22:45Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-23T06:15:32Z",
-      "last_success_at": "2026-12-23T06:15:32Z",
+      "last_attempt_at": "2026-12-24T06:22:45Z",
+      "last_success_at": "2026-12-24T06:22:45Z",
       "record_count": 0,
       "error": null
     },
@@ -62,13 +62,17 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-23T06:15:32Z",
-      "last_success_at": "2026-12-23T06:15:32Z",
+      "last_attempt_at": "2026-12-24T06:22:45Z",
+      "last_success_at": "2026-12-24T06:22:45Z",
       "record_count": 0,
       "error": null
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-24",
+      "url": "data/reports/2026-12-24.md"
+    },
     {
       "date": "2026-12-23",
       "url": "data/reports/2026-12-23.md"
@@ -92,45 +96,9 @@
     {
       "date": "2026-12-16",
       "url": "data/reports/2026-12-16.md"
-    },
-    {
-      "date": "2026-12-14",
-      "url": "data/reports/2026-12-14.md"
     }
   ],
   "recent_changes": [
-    {
-      "id": "ch_a40408c91ba93e6d",
-      "subject_type": "model",
-      "subject_id": "m_f7810925eb5fbc40",
-      "subject_label": "Space Bunny Alpha",
-      "provider_id": "p_openrouter",
-      "field": "model_id",
-      "old_value": null,
-      "new_value": "stealth/space-bunny-alpha",
-      "change_type": "new_model",
-      "detected_at": "2026-09-25T05:05:42Z",
-      "observed_at": "2026-09-25T05:05:42Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": null
-    },
-    {
-      "id": "ch_a31629aaa6d11176",
-      "subject_type": "model",
-      "subject_id": "m_6de714ea45231f24",
-      "subject_label": "Poolside: Laguna S 2.1 (free)",
-      "provider_id": "p_openrouter",
-      "field": "model_id",
-      "old_value": "poolside/laguna-s-2.1:free",
-      "new_value": null,
-      "change_type": "missing_from_source",
-      "detected_at": "2026-09-25T05:05:42Z",
-      "observed_at": "2026-09-25T05:05:42Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": "no longer listed by this source; not a confirmed shutdown"
-    },
     {
       "id": "ch_a7ed804d161c5cfa",
       "subject_type": "model",
@@ -3292,6 +3260,38 @@
       "field": "model_id",
       "old_value": null,
       "new_value": "GLM 5.3 Flash",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_310023d7addcad4d",
+      "subject_type": "model",
+      "subject_id": "m_a1ab6080110b3063",
+      "subject_label": "GLM-4 9B 0414",
+      "provider_id": "p_siliconflow",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "GLM-4 9B 0414",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_15aad0517c1570b7",
+      "subject_type": "model",
+      "subject_id": "m_18e622a26d82899f",
+      "subject_label": "Qwen3.5 4B",
+      "provider_id": "p_siliconflow",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "Qwen3.5 4B",
       "change_type": "new_model",
       "detected_at": "2026-10-14T05:02:49Z",
       "observed_at": "2026-10-14T05:02:49Z",
