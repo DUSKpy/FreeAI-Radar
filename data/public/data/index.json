@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-25T06:26:16Z",
-  "dataset_version": "sha256:10317ab9f7ac7271d12250dfb322d800e1f9246b1fd957c5b50aa45829eaee89",
-  "changes_version": "sha256:002a9359b3d490c060fda45553728bae3488d6ad5e81e60e760b0c8bfa02a779",
+  "generated_at": "2026-12-26T06:13:02Z",
+  "dataset_version": "sha256:ae88ca9f77e7ecf2f7c71ab81414c7c03c41b8b1258b70d7f3bb26a78a73a83a",
+  "changes_version": "sha256:00b64757e7be863c52e59c107734de3847acf432dc8f52a56d406b1cbedc9acf",
   "counts": {
     "providers": 1,
-    "models": 155,
-    "offers": 281,
+    "models": 162,
+    "offers": 289,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 0
+    "changes_today": 7
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "parse_error",
-      "last_attempt_at": "2026-12-25T06:26:15Z",
+      "last_attempt_at": "2026-12-26T06:13:01Z",
       "last_success_at": "2026-12-23T06:15:32Z",
       "record_count": 63,
       "error": "unclassified table: 21 Free Provider Directory; unclassified table: Top Free Models; tables present but zero rows extracted"
@@ -29,9 +29,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-25T06:26:15Z",
-      "last_success_at": "2026-12-25T06:26:15Z",
-      "record_count": 256,
+      "last_attempt_at": "2026-12-26T06:13:01Z",
+      "last_success_at": "2026-12-26T06:13:01Z",
+      "record_count": 264,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-25T06:26:15Z",
+      "last_attempt_at": "2026-12-26T06:13:01Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-25T06:26:15Z",
-      "last_success_at": "2026-12-25T06:26:15Z",
+      "last_attempt_at": "2026-12-26T06:13:01Z",
+      "last_success_at": "2026-12-26T06:13:01Z",
       "record_count": 0,
       "error": null
     },
@@ -62,13 +62,17 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-25T06:26:15Z",
-      "last_success_at": "2026-12-25T06:26:15Z",
+      "last_attempt_at": "2026-12-26T06:13:01Z",
+      "last_success_at": "2026-12-26T06:13:01Z",
       "record_count": 0,
       "error": null
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-26",
+      "url": "data/reports/2026-12-26.md"
+    },
     {
       "date": "2026-12-24",
       "url": "data/reports/2026-12-24.md"
@@ -92,29 +96,9 @@
     {
       "date": "2026-12-17",
       "url": "data/reports/2026-12-17.md"
-    },
-    {
-      "date": "2026-12-16",
-      "url": "data/reports/2026-12-16.md"
     }
   ],
   "recent_changes": [
-    {
-      "id": "ch_1b94320ef41b95a1",
-      "subject_type": "model",
-      "subject_id": "m_bc480f1be3453508",
-      "subject_label": "moonshotai/kimi-k2.6",
-      "provider_id": "p_nvidia",
-      "field": "model_id",
-      "old_value": null,
-      "new_value": "moonshotai/kimi-k2.6",
-      "change_type": "new_model",
-      "detected_at": "2026-09-27T05:26:35Z",
-      "observed_at": "2026-09-27T05:26:35Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": null
-    },
     {
       "id": "ch_08246cd62095ce94",
       "subject_type": "model",
@@ -3292,6 +3276,22 @@
       "field": "model_id",
       "old_value": null,
       "new_value": "MiMo V2.6 Flash",
+      "change_type": "new_model",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_80a54acfbf9501ab",
+      "subject_type": "model",
+      "subject_id": "m_92a65a35a1ccae7f",
+      "subject_label": "TH-Rudder",
+      "provider_id": "p_token-harbor",
+      "field": "model_id",
+      "old_value": null,
+      "new_value": "TH-Rudder",
       "change_type": "new_model",
       "detected_at": "2026-10-14T05:02:49Z",
       "observed_at": "2026-10-14T05:02:49Z",
