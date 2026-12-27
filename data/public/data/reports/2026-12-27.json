@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T05:59:24Z",
+  "data_cutoff": "2026-12-27T05:59:22Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 3,
+    "success_rate_percent": 60.0
+  },
+  "counts": {
+    "new": 4,
+    "important": 0,
+    "pending": 4,
+    "total": 4
+  },
+  "new_entries": [
+    {
+      "id": "ch_517bbfd9a3cae6cc",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_b344f25e6f755bd2",
+      "subject_label": "Arka 1.2 Max",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Arka 1.2 Max",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_5f0fc8782cb297b2",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_e0320915895af7ce",
+      "subject_label": "Gemini 3.1 Flash Lite",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Gemini 3.1 Flash Lite",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_b8f4b195c4f6f773",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_ac6fd07006e69b82",
+      "subject_label": "Gemini 3.5 Flash Lite",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Gemini 3.5 Flash Lite",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_0bcd84da5c1d3ce9",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_a4f933b867ba87a0",
+      "subject_label": "Qwen3 Coder",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Qwen3 Coder",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ],
+  "important_changes": [],
+  "pending": [
+    {
+      "id": "ch_517bbfd9a3cae6cc",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_b344f25e6f755bd2",
+      "subject_label": "Arka 1.2 Max",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Arka 1.2 Max",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_5f0fc8782cb297b2",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_e0320915895af7ce",
+      "subject_label": "Gemini 3.1 Flash Lite",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Gemini 3.1 Flash Lite",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_b8f4b195c4f6f773",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_ac6fd07006e69b82",
+      "subject_label": "Gemini 3.5 Flash Lite",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Gemini 3.5 Flash Lite",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_0bcd84da5c1d3ce9",
+      "type": "new_model",
+      "subject_type": "model",
+      "subject_id": "m_a4f933b867ba87a0",
+      "subject_label": "Qwen3 Coder",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": null,
+      "new": "Qwen3 Coder",
+      "detected_at": "2026-12-27T05:59:22Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    }
+  ]
+}
