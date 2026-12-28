@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T05:59:24Z",
-  "dataset_version": "sha256:1045ae371e56a268345696eb1f5c2eeaa3b71b6ca935bd00034fe934012d6f56",
-  "changes_version": "sha256:55a8f5d423c37c18d7a0e05d528d4806e82dafa3fc5b9a6ba9292ce0a314c8cb",
+  "generated_at": "2026-12-28T06:55:54Z",
+  "dataset_version": "sha256:b40a1e7da93d9be006198cbdef7796c57944080ed86a83c16fb619bc3b3c7a18",
+  "changes_version": "sha256:8fa77e52283f8faaee428f207b591cd39101fbc3d34ae727197e105499e98160",
   "counts": {
     "providers": 1,
-    "models": 166,
-    "offers": 296,
+    "models": 180,
+    "offers": 318,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 4
+    "changes_today": 54
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "parse_error",
-      "last_attempt_at": "2026-12-27T05:59:22Z",
+      "last_attempt_at": "2026-12-28T06:55:51Z",
       "last_success_at": "2026-12-23T06:15:32Z",
       "record_count": 63,
       "error": "unclassified table: 21 Free Provider Directory; unclassified table: Top Free Models; tables present but zero rows extracted"
@@ -29,9 +29,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-27T05:59:22Z",
-      "last_success_at": "2026-12-27T05:59:22Z",
-      "record_count": 269,
+      "last_attempt_at": "2026-12-28T06:55:51Z",
+      "last_success_at": "2026-12-28T06:55:51Z",
+      "record_count": 290,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2026-12-27T05:59:22Z",
+      "last_attempt_at": "2026-12-28T06:55:51Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-27T05:59:22Z",
-      "last_success_at": "2026-12-27T05:59:22Z",
+      "last_attempt_at": "2026-12-28T06:55:51Z",
+      "last_success_at": "2026-12-28T06:55:51Z",
       "record_count": 0,
       "error": null
     },
@@ -62,13 +62,17 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2026-12-27T05:59:22Z",
-      "last_success_at": "2026-12-27T05:59:22Z",
+      "last_attempt_at": "2026-12-28T06:55:51Z",
+      "last_success_at": "2026-12-28T06:55:51Z",
       "record_count": 0,
       "error": null
     }
   ],
   "reports": [
+    {
+      "date": "2026-12-28",
+      "url": "data/reports/2026-12-28.md"
+    },
     {
       "date": "2026-12-27",
       "url": "data/reports/2026-12-27.md"
@@ -92,29 +96,9 @@
     {
       "date": "2026-12-21",
       "url": "data/reports/2026-12-21.md"
-    },
-    {
-      "date": "2026-12-20",
-      "url": "data/reports/2026-12-20.md"
     }
   ],
   "recent_changes": [
-    {
-      "id": "ch_08246cd62095ce94",
-      "subject_type": "model",
-      "subject_id": "m_6de714ea45231f24",
-      "subject_label": "Poolside: Laguna S 2.1 (free)",
-      "provider_id": "p_openrouter",
-      "field": "model_id",
-      "old_value": null,
-      "new_value": "poolside/laguna-s-2.1:free",
-      "change_type": "new_model",
-      "detected_at": "2026-09-29T05:52:07Z",
-      "observed_at": "2026-09-29T05:52:07Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": null
-    },
     {
       "id": "ch_95f2013b2031bf85",
       "subject_type": "model",
@@ -3296,6 +3280,22 @@
       "detected_at": "2026-10-14T05:02:49Z",
       "observed_at": "2026-10-14T05:02:49Z",
       "source_id": "free-llm",
+      "confirmed": false,
+      "note": null
+    },
+    {
+      "id": "ch_821d28403c36d6da",
+      "subject_type": "offer",
+      "subject_id": "o_54c21a5dd7e285e8",
+      "subject_label": "Groq",
+      "provider_id": "p_groq",
+      "field": "quota",
+      "old_value": 14400.0,
+      "new_value": 30000000.0,
+      "change_type": "quota_changed",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm-github",
       "confirmed": false,
       "note": null
     }

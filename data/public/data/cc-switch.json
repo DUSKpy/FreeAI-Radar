@@ -58,7 +58,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "Agnes 2.5 Flash",
+              "value": "ALIA 40B Instruct",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -89,7 +89,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "claude",
             "base_url": null,
-            "model_id": "Agnes 2.5 Flash",
+            "model_id": "ALIA 40B Instruct",
             "protocols": [],
             "api_key": null
           },
@@ -142,7 +142,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "Agnes 2.5 Flash",
+              "value": "ALIA 40B Instruct",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -173,7 +173,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "codex",
             "base_url": null,
-            "model_id": "Agnes 2.5 Flash",
+            "model_id": "ALIA 40B Instruct",
             "protocols": [],
             "api_key": null
           },
@@ -226,7 +226,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "Agnes 2.5 Flash",
+              "value": "ALIA 40B Instruct",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -257,7 +257,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "gemini",
             "base_url": null,
-            "model_id": "Agnes 2.5 Flash",
+            "model_id": "ALIA 40B Instruct",
             "protocols": [],
             "api_key": null
           },
@@ -310,7 +310,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "Agnes 2.5 Flash",
+              "value": "ALIA 40B Instruct",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -341,7 +341,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "opencode",
             "base_url": null,
-            "model_id": "Agnes 2.5 Flash",
+            "model_id": "ALIA 40B Instruct",
             "protocols": [],
             "api_key": null
           },
@@ -394,7 +394,7 @@
             {
               "key": "model",
               "label": "模型 ID",
-              "value": "Agnes 2.5 Flash",
+              "value": "ALIA 40B Instruct",
               "required": false,
               "hint": "精确的上游模型标识",
               "secret": false,
@@ -425,7 +425,7 @@
             "provider_name": "Google AI Studio 🟢 No card",
             "target_app": "openclaw",
             "base_url": null,
-            "model_id": "Agnes 2.5 Flash",
+            "model_id": "ALIA 40B Instruct",
             "protocols": [],
             "api_key": null
           },
