@@ -1,0 +1,81 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T07:28:10Z",
+  "data_cutoff": "2026-12-29T07:28:09Z",
+  "collection": {
+    "enabled_sources": 5,
+    "succeeded_sources": 3,
+    "success_rate_percent": 60.0
+  },
+  "counts": {
+    "new": 0,
+    "important": 2,
+    "pending": 2,
+    "total": 2
+  },
+  "new_entries": [],
+  "important_changes": [
+    {
+      "id": "ch_53255849134af86e",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_2571814b7022e67f",
+      "subject_label": "DeepSeek Flash 4.1 Cyber",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "DeepSeek Flash 4.1 Cyber",
+      "new": null,
+      "detected_at": "2026-12-29T07:28:09Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_31d9aa127ca587ba",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_6adcccc752b0cd33",
+      "subject_label": "GLM 5.3 Flash Cyber",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "GLM 5.3 Flash Cyber",
+      "new": null,
+      "detected_at": "2026-12-29T07:28:09Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ],
+  "pending": [
+    {
+      "id": "ch_53255849134af86e",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_2571814b7022e67f",
+      "subject_label": "DeepSeek Flash 4.1 Cyber",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "DeepSeek Flash 4.1 Cyber",
+      "new": null,
+      "detected_at": "2026-12-29T07:28:09Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_31d9aa127ca587ba",
+      "type": "missing_from_source",
+      "subject_type": "model",
+      "subject_id": "m_6adcccc752b0cd33",
+      "subject_label": "GLM 5.3 Flash Cyber",
+      "provider_id": "p_google-ai-studio-no-card",
+      "field": "model_id",
+      "old": "GLM 5.3 Flash Cyber",
+      "new": null,
+      "detected_at": "2026-12-29T07:28:09Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    }
+  ]
+}
