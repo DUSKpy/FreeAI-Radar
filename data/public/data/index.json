@@ -1,15 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2027-01-01T07:14:26Z",
-  "dataset_version": "sha256:9bd1bf2c1a0c03ee3c08f44ad2e2e841776f1b217247e2c6327c6d04b773d1d5",
-  "changes_version": "sha256:9eedbe25b0fe429df526cde640dc2ae434532b9d79462228b64334388de8bca7",
+  "generated_at": "2027-01-02T06:45:35Z",
+  "dataset_version": "sha256:9dfa46a09856a061a1238e37551a0bd39fb9eab98dfa49688eea69c11f661341",
+  "changes_version": "sha256:b1b5794613774abd4fdc1573f37e8f323c3716ce45921bbd912999d2d39a41f4",
   "counts": {
     "providers": 1,
-    "models": 187,
-    "offers": 323,
+    "models": 188,
+    "offers": 324,
     "official_confirmed": 25,
     "needs_review": 1,
-    "changes_today": 31
+    "changes_today": 1
   },
   "sources": [
     {
@@ -18,7 +18,7 @@
       "source_family": "freellm-net",
       "enabled": true,
       "status": "parse_error",
-      "last_attempt_at": "2027-01-01T07:14:24Z",
+      "last_attempt_at": "2027-01-02T06:45:33Z",
       "last_success_at": "2026-12-23T06:15:32Z",
       "record_count": 63,
       "error": "unclassified table: 20 Free Provider Directory; unclassified table: Top Free Models; tables present but zero rows extracted"
@@ -29,9 +29,9 @@
       "source_family": "free-llm",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2027-01-01T07:14:24Z",
-      "last_success_at": "2027-01-01T07:14:24Z",
-      "record_count": 296,
+      "last_attempt_at": "2027-01-02T06:45:33Z",
+      "last_success_at": "2027-01-02T06:45:33Z",
+      "record_count": 300,
       "error": null
     },
     {
@@ -40,7 +40,7 @@
       "source_family": "google",
       "enabled": true,
       "status": "failed",
-      "last_attempt_at": "2027-01-01T07:14:24Z",
+      "last_attempt_at": "2027-01-02T06:45:33Z",
       "last_success_at": "2026-11-02T06:24:30Z",
       "record_count": 75,
       "error": "refused to fetch https://aistudio.google.com/docs/rate-limits: host aistudio.google.com outside allowed_domains ['ai.google.dev']"
@@ -51,8 +51,8 @@
       "source_family": "groq",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2027-01-01T07:14:24Z",
-      "last_success_at": "2027-01-01T07:14:24Z",
+      "last_attempt_at": "2027-01-02T06:45:33Z",
+      "last_success_at": "2027-01-02T06:45:33Z",
       "record_count": 0,
       "error": null
     },
@@ -62,13 +62,17 @@
       "source_family": "openrouter",
       "enabled": true,
       "status": "ok",
-      "last_attempt_at": "2027-01-01T07:14:24Z",
-      "last_success_at": "2027-01-01T07:14:24Z",
+      "last_attempt_at": "2027-01-02T06:45:33Z",
+      "last_success_at": "2027-01-02T06:45:33Z",
       "record_count": 0,
       "error": null
     }
   ],
   "reports": [
+    {
+      "date": "2027-01-02",
+      "url": "data/reports/2027-01-02.md"
+    },
     {
       "date": "2027-01-01",
       "url": "data/reports/2027-01-01.md"
@@ -92,45 +96,9 @@
     {
       "date": "2026-12-26",
       "url": "data/reports/2026-12-26.md"
-    },
-    {
-      "date": "2026-12-24",
-      "url": "data/reports/2026-12-24.md"
     }
   ],
   "recent_changes": [
-    {
-      "id": "ch_7b1660709360c291",
-      "subject_type": "model",
-      "subject_id": "m_a6d996da76d5295f",
-      "subject_label": "poolside/laguna-xs-2.1",
-      "provider_id": "p_nvidia",
-      "field": "model_id",
-      "old_value": null,
-      "new_value": "poolside/laguna-xs-2.1",
-      "change_type": "new_model",
-      "detected_at": "2026-10-04T06:03:02Z",
-      "observed_at": "2026-10-04T06:03:02Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": null
-    },
-    {
-      "id": "ch_c7b3cbc79703f78c",
-      "subject_type": "model",
-      "subject_id": "m_bc480f1be3453508",
-      "subject_label": "moonshotai/kimi-k2.6",
-      "provider_id": "p_nvidia",
-      "field": "model_id",
-      "old_value": "moonshotai/kimi-k2.6",
-      "new_value": null,
-      "change_type": "missing_from_source",
-      "detected_at": "2026-10-04T06:03:02Z",
-      "observed_at": "2026-10-04T06:03:02Z",
-      "source_id": "free-llm",
-      "confirmed": false,
-      "note": "no longer listed by this source; not a confirmed shutdown"
-    },
     {
       "id": "ch_f985613a984d49b3",
       "subject_type": "provider",
@@ -3296,6 +3264,38 @@
       "detected_at": "2026-10-14T05:02:49Z",
       "observed_at": "2026-10-14T05:02:49Z",
       "source_id": "freellm-net",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_2d42d0affee0cde5",
+      "subject_type": "model",
+      "subject_id": "m_76e9b3b929e7f840",
+      "subject_label": "Gemini 3.5 Flash",
+      "provider_id": "p_google-ai-studio",
+      "field": "model_id",
+      "old_value": "Gemini 3.5 Flash",
+      "new_value": null,
+      "change_type": "missing_from_source",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "free-llm",
+      "confirmed": false,
+      "note": "no longer listed by this source; not a confirmed shutdown"
+    },
+    {
+      "id": "ch_bad7521b93478f72",
+      "subject_type": "model",
+      "subject_id": "m_61a349a4ba053d53",
+      "subject_label": "Gemma 2 9B Instruct",
+      "provider_id": "p_hugging-face-inference",
+      "field": "model_id",
+      "old_value": "Gemma 2 9B Instruct",
+      "new_value": null,
+      "change_type": "missing_from_source",
+      "detected_at": "2026-10-14T05:02:49Z",
+      "observed_at": "2026-10-14T05:02:49Z",
+      "source_id": "unknown",
       "confirmed": false,
       "note": "no longer listed by this source; not a confirmed shutdown"
     }
